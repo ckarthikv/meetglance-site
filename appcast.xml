@@ -3,6 +3,14 @@
     <channel>
         <title>MeetGlance</title>
         <item>
+            <title>0.6</title>
+            <pubDate>Sun, 29 Nov 2026 20:59:55 +0530</pubDate>
+            <sparkle:version>304</sparkle:version>
+            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://getmeetglance.com/download/MeetGlance-0.6.dmg" length="6509844" type="application/octet-stream" sparkle:edSignature="bz8pza/yqIQf93rTNMufz0gvUJxpC4GWy+Rt4Dq76IHoNdipuZWNt3hNp176Kdzr88DLHk739i1POR3j3fYJDw=="/>
+        </item>
+        <item>
             <title>0.5</title>
             <pubDate>Sun, 29 Nov 2026 11:50:17 +0530</pubDate>
             <sparkle:version>257</sparkle:version>
