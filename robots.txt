@@ -1,0 +1,6 @@
+# Everyone (search engines and AI agents) may read the site.
+User-agent: *
+Allow: /
+Disallow: /dashboard/
+
+Sitemap: https://getmeetglance.com/sitemap.xml
