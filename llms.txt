@@ -12,7 +12,7 @@
 ## Links
 
 - [Home page](https://getmeetglance.com/): what MeetGlance does, how it works, pricing and FAQ
-- [Download for Mac](https://getmeetglance.com/download/MeetGlance.dmg)
+- [Download for Mac](https://download.getmeetglance.com/MeetGlance.dmg)
 - [Privacy policy](https://getmeetglance.com/privacy.html)
 - [Terms](https://getmeetglance.com/terms.html)
 - [Support](mailto:support@getmeetglance.com): support@getmeetglance.com

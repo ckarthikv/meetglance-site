@@ -24,10 +24,10 @@
 <div class="wrap">
   <a class="top" href="index.html">MeetGlance</a>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated 29 November 2026</p>
+  <p class="updated">Last updated 7 December 2026</p>
 
   <div class="box">
-    <p style="margin:0"><b>In short:</b> your calls are transcribed on your Mac and never recorded. To write an answer, MeetGlance sends the question, a short slice of the conversation and a few passages from your files through our server to our AI provider. None of that is stored. Our server keeps only your Google account id, your email address and the minutes you've used.</p>
+    <p style="margin:0"><b>In short:</b> your calls are transcribed on your Mac and never recorded. To write an answer, MeetGlance sends the question, a short slice of the conversation and a few passages from your sources through our server to our AI provider. None of that is stored. Our server keeps only your Google account id, your email address and the minutes you've used.</p>
   </div>
 
   <p>This policy covers the MeetGlance app for Mac and this website. MeetGlance is made by Karthik Vaidyanath ("we", "us"). Contact: <a href="mailto:support@getmeetglance.com">support@getmeetglance.com</a>.</p>
@@ -39,25 +39,41 @@
     <li>Audio is never recorded, saved or uploaded. The transcript is kept in memory and discarded when you stop listening.</li>
   </ul>
 
-  <h2>Your files</h2>
+  <h2>Your sources</h2>
   <ul>
-    <li>Files and links you add are read and indexed on your Mac. The app remembers which files you added, not their contents.</li>
+    <li><b>Company knowledge.</b> The sources you connect for every call (your company's websites, your Granola notes and files you add as company knowledge) are read on your Mac and their text is stored on your Mac in an encrypted database, so answers are quick. The encryption key is kept in your Mac's Keychain. None of it is stored on our server. Removing a source in the app deletes what was read from it.</li>
+    <li><b>For one meeting.</b> Files and links you add for a single meeting are read and indexed on your Mac. The app remembers which files you added, not their contents.</li>
     <li>For each answer, only the few passages needed are sent, never whole files.</li>
+  </ul>
+
+  <h3>Websites you add</h3>
+  <ul>
+    <li>You can add a website as a source. MeetGlance reads its public pages (up to about 2,000) directly from your Mac, respects the site's robots.txt, and checks for changes about once a week. Only the passages needed for an answer are sent, as described below.</li>
+    <li>If you sign in with a work email address, MeetGlance adds your company's website (the domain of your email) as a source automatically, right after sign-in. This happens on your Mac: your email address is not sent anywhere new, and free email providers (such as Gmail or Outlook.com) are skipped. You can remove the website at any time, and it won't be added again automatically.</li>
+  </ul>
+
+  <h3>Granola meeting notes</h3>
+  <ul>
+    <li>Connecting Granola is optional. When you connect it, MeetGlance signs in through Granola's official service and reads your Granola meeting notes into your company knowledge on your Mac, checking for new notes about once an hour.</li>
+    <li>If you search for a meeting in the app, the search you type is sent to Granola. No calendar data is sent to Granola.</li>
+    <li>Only the passages needed for an answer are sent, as described below.</li>
+    <li>Your Granola sign-in token is kept in your Mac's Keychain. You can disconnect Granola in the app at any time, which deletes the notes stored on your Mac.</li>
   </ul>
 
   <h2>Answers and the AI provider</h2>
   <ul>
-    <li>When a question is heard on the call, or you type one, the app sends the question, a short slice of the recent conversation and the relevant passages from your files to the MeetGlance server, which passes them to Anthropic (Claude) to write the answer.</li>
+    <li>When a question is heard on the call, or you type one, the app sends the question, a short slice of the recent conversation and the relevant passages from your sources to the MeetGlance server, which passes them to Anthropic (Claude) to write the answer.</li>
+    <li>To recognise names and product terms that speech recognition misheard, these requests also include a short list of names and terms taken from your sources.</li>
     <li>The server does not store or log this content. It keeps only technical timings (how long a request took), with no content attached.</li>
     <li>Anthropic processes the request under its commercial terms, which do not allow it to train models on this data. See <a href="https://www.anthropic.com/legal/privacy">anthropic.com/legal/privacy</a>.</li>
-    <li>If you haven't added any files, nothing from your call is sent.</li>
+    <li>If you haven't added any sources, nothing from your call is sent.</li>
   </ul>
 
   <h2>Your account</h2>
   <ul>
     <li>You sign in with Google. Our server stores your Google account id, your email address, the minutes you've used, your subscription status, your Stripe customer id if you subscribe, and when your account was created. Minutes are counted while you're listening, one at a time.</li>
     <li>We use this to run your account: free minutes, your subscription, and limits that prevent abuse.</li>
-    <li><b>Product usage counts.</b> To learn whether MeetGlance helps, the app sends us simple counts tied to your account: when you add a source or start and stop listening, how many answers were shown and opened in a call, how many follow-ups you asked, your one-tap answer to &ldquo;Did any answer help on that call?&rdquo;, and what you mostly use MeetGlance for, if you tell us. These never include anything said on a call or anything from your files.</li>
+    <li><b>Product usage counts.</b> To learn whether MeetGlance helps, the app sends us simple counts tied to your account: when you add a source or start and stop listening, how many answers were shown and opened in a call, how many follow-ups you asked, your one-tap answer to &ldquo;Did any answer help on that call?&rdquo;, and what you mostly use MeetGlance for, if you tell us. These never include anything said on a call or anything from your sources.</li>
     <li>Subscriptions are sold and billed by Stripe, which acts as the merchant of record and handles payment and tax. We never see your card details. See <a href="https://stripe.com/privacy">stripe.com/privacy</a>.</li>
     <li>You can ask us to delete your account and its data at any time by emailing <a href="mailto:support@getmeetglance.com">support@getmeetglance.com</a>. We delete it within 30 days.</li>
   </ul>
@@ -67,10 +83,23 @@
   <ul>
     <li><b>Sign in</b> (<code>openid</code>, <code>email</code>): your email address and Google account id, used to create and identify your MeetGlance account.</li>
     <li><b>Google Drive</b> (<code>drive.file</code>, optional): access to only the Drive files you pick or that MeetGlance opens for you. It cannot see the rest of your Drive. File contents are read and indexed on your Mac, and only the passages needed for an answer are sent as described above.</li>
-    <li><b>Google Calendar</b> (<code>calendar.events.readonly</code>, optional): read-only access to your calendar events. These are used on your Mac to show your next meeting and to add the files attached to it. Calendar data is not sent to our server.</li>
+    <li><b>Google Calendar</b> (<code>calendar.events.owned.readonly</code>, optional): read-only access to the events on your own calendar. These are used on your Mac to show your next meeting and to add the files attached to it. Calendar data is not sent to our server.</li>
+    <li><b>Who you're meeting.</b> With Calendar connected, MeetGlance also reads the names and email addresses of the people invited to your current and next meetings. They're used on your Mac only, to tell which of your own documents are about the people you're meeting, so those documents rank a little higher when the app looks for an answer. Names and email addresses are never sent to our server or to Anthropic, and they're not stored: they're re-read with each calendar refresh and are gone when you quit. Your own domains, free email providers (such as Gmail) and rooms on the invite are ignored.</li>
     <li>Google sign-in tokens are kept in your Mac's Keychain. Google data is never sold, never used for advertising, and never used to train AI models. People do not read it.</li>
     <li>MeetGlance's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
     <li>You can disconnect Drive or Calendar in the app at any time, and revoke all access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+  </ul>
+
+  <h2 id="security">How we protect your data</h2>
+  <ul>
+    <li><b>Encryption in transit.</b> Everything the app sends or receives (to Google, to our server and to Anthropic) travels over encrypted HTTPS (TLS).</li>
+    <li><b>Google data stays on your Mac.</b> Calendar events and Drive file contents are read and processed on your Mac. Calendar data is never sent to our server, and only the passages needed for an answer are sent, as described above.</li>
+    <li><b>Tokens in the Keychain.</b> Google sign-in tokens are stored only in your Mac's Keychain, which macOS encrypts. They are locked to that Mac and readable only while it is unlocked. Our server never receives or stores your Google tokens; it only checks Google's signature on your sign-in.</li>
+    <li><b>Encrypted on your Mac.</b> Company knowledge stored on your Mac is encrypted, with its key in your Mac's Keychain.</li>
+    <li><b>Minimal storage, encrypted at rest.</b> Our server stores only the account details listed above, in a database hosted by Cloudflare that is encrypted at rest. It never stores call content, file content or Google data.</li>
+    <li><b>Restricted access.</b> Only the MeetGlance team (currently one person) can access the server and its database, through accounts protected with two-factor authentication. Nobody reads Google data.</li>
+    <li><b>Short-lived data.</b> Call transcripts stay in memory and are discarded when you stop listening. Files attached to a calendar invite are removed when the meeting ends.</li>
+    <li><b>If something goes wrong.</b> If we learn of a breach that affects your data, we will tell you and the relevant authorities as the law requires.</li>
   </ul>
 
   <h2>Updates</h2>
