@@ -3,6 +3,14 @@
     <channel>
         <title>MeetGlance</title>
         <item>
+            <title>0.9.1</title>
+            <pubDate>Tue, 08 Dec 2026 17:17:31 +0530</pubDate>
+            <sparkle:version>507</sparkle:version>
+            <sparkle:shortVersionString>0.9.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
+            <enclosure url="https://download.getmeetglance.com/MeetGlance-0.9.1.dmg" length="111581137" type="application/octet-stream" sparkle:edSignature="2rVk1VSz9OwsC1a2RvaWUfsD1V29L0o3l14yKifq6x5RQD36kZcNAjz+4Er6SCqYcERr38jsWPe6NaO++jvtAw=="/>
+        </item>
+        <item>
             <title>0.9</title>
             <pubDate>Mon, 07 Dec 2026 23:35:40 +0530</pubDate>
             <sparkle:version>502</sparkle:version>
@@ -17,14 +25,6 @@
             <sparkle:shortVersionString>0.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
             <enclosure url="https://getmeetglance.com/download/MeetGlance-0.7.dmg" length="6533353" type="application/octet-stream" sparkle:edSignature="NrEb+1ZaX3atYMcoQxfn60/eip/6QLCEiFOSxkNPfiKv4vMCznA6UieDW9rqfXsylXu+wRP14J/Sd/2v4RpgBQ=="/>
-        </item>
-        <item>
-            <title>0.6</title>
-            <pubDate>Sun, 29 Nov 2026 20:59:55 +0530</pubDate>
-            <sparkle:version>304</sparkle:version>
-            <sparkle:shortVersionString>0.6</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.4</sparkle:minimumSystemVersion>
-            <enclosure url="https://getmeetglance.com/download/MeetGlance-0.6.dmg" length="6509844" type="application/octet-stream" sparkle:edSignature="bz8pza/yqIQf93rTNMufz0gvUJxpC4GWy+Rt4Dq76IHoNdipuZWNt3hNp176Kdzr88DLHk739i1POR3j3fYJDw=="/>
         </item>
     </channel>
 </rss>
