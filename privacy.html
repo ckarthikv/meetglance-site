@@ -41,8 +41,8 @@
 
   <h2>Your sources</h2>
   <ul>
-    <li><b>Company knowledge.</b> The sources you connect for every call (your company's websites, your Granola notes and files you add as company knowledge) are read on your Mac and their text is stored on your Mac in an encrypted database, so answers are quick. The encryption key is kept in your Mac's Keychain. None of it is stored on our server. Removing a source in the app deletes what was read from it.</li>
-    <li><b>For one meeting.</b> Files and links you add for a single meeting are read and indexed on your Mac. The app remembers which files you added, not their contents.</li>
+    <li><b>Company knowledge.</b> The sources you connect (your company's websites, files, meeting notes, your CRM and the apps listed below) are read on your Mac and their text is stored on your Mac in an encrypted database, so answers are quick. The encryption key is kept in your Mac's Keychain. None of it is stored on our server. Removing a source in the app deletes what was read from it.</li>
+    <li><b>Files from a meeting's invite.</b> When you start listening to a meeting, the files linked in its invite are read on your Mac and kept with your sources until you remove them. Each is linked on your Mac to the client it belongs to (the outside attendees' company, or a client named in the meeting title, the file name or its text), so that in a meeting with one client, answers leave out documents that belong to a different client. Nothing about this leaves your Mac.</li>
     <li>For each answer, only the few passages needed are sent, never whole files.</li>
   </ul>
 
@@ -58,6 +58,35 @@
     <li>If you search for a meeting in the app, the search you type is sent to Granola. No calendar data is sent to Granola.</li>
     <li>Only the passages needed for an answer are sent, as described below.</li>
     <li>Your Granola sign-in token is kept in your Mac's Keychain. You can disconnect Granola in the app at any time, which deletes the notes stored on your Mac.</li>
+  </ul>
+
+  <h3>Notion pages</h3>
+  <ul>
+    <li>Connecting Notion is optional. MeetGlance signs in through Notion's official service and only reads: it never creates, changes or deletes anything in Notion.</li>
+    <li>It reads the Notion pages you work with most, directly from your Mac, and checks for new pages every few hours. No calendar or meeting data is sent to Notion.</li>
+    <li>Only the passages needed for an answer are sent, as described below. Your Notion sign-in token is kept in your Mac's Keychain. Disconnecting Notion deletes the pages read from it.</li>
+  </ul>
+
+  <h3>HubSpot (CRM)</h3>
+  <ul>
+    <li>Connecting HubSpot is optional. MeetGlance asks for read-only access and never creates, changes or deletes anything in your CRM.</li>
+    <li>It reads your companies, contacts (name, job title, company, email address), deals, and the notes, calls, emails and meetings logged in HubSpot, directly from your Mac, and checks for changes every few hours. No calendar or meeting data is sent to HubSpot.</li>
+    <li>Signing in passes through our server once, and again each time the sign-in is renewed, because HubSpot requires a secret that can't be stored in the app. Our server passes the sign-in on and keeps neither it nor any CRM data.</li>
+    <li>Only the passages needed for an answer are sent, as described below. Your HubSpot sign-in token is kept in your Mac's Keychain. Disconnecting HubSpot deletes everything read from it.</li>
+  </ul>
+
+  <h3>Fireflies and Fathom meeting notes</h3>
+  <ul>
+    <li>Connecting Fireflies or Fathom is optional. MeetGlance signs in through their official services and only reads: it never changes, shares or deletes anything there.</li>
+    <li>It reads your meetings (title, date, participants, summary) and the transcripts of your most recent meetings, directly from your Mac, and checks for new meetings every few hours. No calendar data is sent to them.</li>
+    <li>Only the passages needed for an answer are sent, as described below. Sign-in tokens are kept in your Mac's Keychain. Disconnecting deletes the meetings read from that service.</li>
+  </ul>
+
+  <h3>Apple Calendar, Outlook Calendar and OneDrive</h3>
+  <ul>
+    <li><b>Apple Calendar</b> (optional, with your permission in macOS) reads the calendars already added to your Mac, such as Exchange, iCloud or Google, to show your current or next meeting and the files linked in its invite. Events are read on your Mac only and not sent anywhere. You can remove access in System Settings › Privacy &amp; Security › Calendars.</li>
+    <li><b>Microsoft</b> (optional) asks only for what you choose: Outlook Calendar (read your events) or OneDrive (read your files). It never changes anything in your Microsoft account. Outlook events, from a few hours ago to the next 90 minutes, are read directly from your Mac and not stored or sent anywhere. From OneDrive, MeetGlance lists your recent files, or those matching what you type, and reads only the files you choose or that are linked in a meeting's invite, keeping them on your Mac until you remove them.</li>
+    <li>The names and email addresses of people invited to a meeting, from any of these calendars, are used on your Mac only, as described under &ldquo;Who you're meeting&rdquo; below, and are never sent to our server or to Anthropic. Sign-in tokens are kept in your Mac's Keychain.</li>
   </ul>
 
   <h2>Answers and the AI provider</h2>
@@ -98,7 +127,7 @@
     <li><b>Encrypted on your Mac.</b> Company knowledge stored on your Mac is encrypted, with its key in your Mac's Keychain.</li>
     <li><b>Minimal storage, encrypted at rest.</b> Our server stores only the account details listed above, in a database hosted by Cloudflare that is encrypted at rest. It never stores call content, file content or Google data.</li>
     <li><b>Restricted access.</b> Only the MeetGlance team (currently one person) can access the server and its database, through accounts protected with two-factor authentication. Nobody reads Google data.</li>
-    <li><b>Short-lived data.</b> Call transcripts stay in memory and are discarded when you stop listening. Files attached to a calendar invite are kept with your sources on your Mac (encrypted) until you remove them in Manage sources.</li>
+    <li><b>Short-lived data.</b> Call transcripts stay in memory and are discarded when you stop listening. Files attached to a calendar invite are kept with your sources on your Mac (encrypted) until you remove them in Connected sources.</li>
     <li><b>If something goes wrong.</b> If we learn of a breach that affects your data, we will tell you and the relevant authorities as the law requires.</li>
   </ul>
 
