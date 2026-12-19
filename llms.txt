@@ -3,7 +3,7 @@
 > MeetGlance is a Mac app for live meeting assistance. It hears the questions you're asked on a call and shows the answer from your own files, right under your camera. Only you can see it.
 
 - Works with Zoom, Google Meet, Microsoft Teams, Slack and Webex calls; there is no bot in the meeting.
-- Answers come only from the sources you connect (files on your Mac, Google Drive files you pick, files attached to your calendar invite), and each answer shows the file it came from.
+- Answers come only from the sources you connect, and each answer shows the source it came from. Sources: your company website, files on your Mac, Google Drive files you pick, OneDrive, Notion, Granola, Fireflies, Fathom, HubSpot, and the files attached to your meeting invites from Google Calendar, Outlook Calendar or Apple Calendar.
 - Speech is transcribed on your Mac and never recorded or saved. Only the question and the few passages needed for an answer are sent out, and they aren't stored.
 - The answer panel is excluded from screen sharing.
 - Requirements: macOS 14.4 (Sonoma) or later, Apple silicon or Intel.
