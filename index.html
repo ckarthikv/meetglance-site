@@ -162,10 +162,9 @@
   .step .chips span{font-size:12.5px;padding:4px 10px}
   /* Sources by kind (same groups as the app): a label column and one line each. */
   .srcs{margin:14px 0 0;display:grid;gap:0}
-  .srcs div{display:grid;grid-template-columns:69px 1fr;gap:1px;padding:7px 0;border-top:1px solid var(--line2)}
-  .srcs div:first-child{border-top:0;padding-top:2px}
-  .srcs dt{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#8a8a93;padding-top:2px}
-  .srcs dd{margin:0;font-size:13.5px;color:var(--muted);line-height:1.45}
+  .srcs div{padding:5px 0}
+  .srcs dt{font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#8a8a93;margin-bottom:5px}
+  .srcs dd.chips{margin:0;gap:6px}
   .chips .soon{border-style:dashed;color:var(--faint)}
   .chips .soon i{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;margin-left:4px;color:#b3b3bb}
   .step .n,.dh .eyebrow,.flow .k{color:#8a8a93}
@@ -344,11 +343,11 @@
         <h3>Connect your sources</h3>
         <p>Your website, files, meeting notes and CRM, plus the files on your calendar invite.</p>
         <dl class="srcs">
-          <div><dt>Website</dt><dd>Your website</dd></div>
-          <div><dt>Files</dt><dd>Mac files &middot; Google Drive &middot; OneDrive</dd></div>
-          <div><dt>Notes</dt><dd>Granola &middot; Fireflies &middot; Fathom &middot; Notion</dd></div>
-          <div><dt>CRM</dt><dd>HubSpot</dd></div>
-          <div><dt>Calendar</dt><dd>Google &middot; Outlook &middot; Apple</dd></div>
+          <div><dt>Website</dt><dd class="chips"><span>Your website</span></dd></div>
+          <div><dt>Files</dt><dd class="chips"><span>Mac files</span><span>Google Drive</span><span>OneDrive</span></dd></div>
+          <div><dt>Notes</dt><dd class="chips"><span>Granola</span><span>Fireflies</span><span>Fathom</span><span>Notion</span></dd></div>
+          <div><dt>CRM</dt><dd class="chips"><span>HubSpot</span></dd></div>
+          <div><dt>Calendar</dt><dd class="chips"><span>Google</span><span>Outlook</span><span>Apple</span></dd></div>
         </dl>
       </div>
       <div class="card step">
